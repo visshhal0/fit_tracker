@@ -1,0 +1,286 @@
+.container {
+  display: flex;
+  height: calc(100vh - 64px); /* Full height minus header */
+  background-color: var(--color-background);
+  overflow: hidden;
+}
+
+/* Contacts Sidebar */
+.contactsSidebar {
+  width: 320px;
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebarHeader {
+  padding: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sidebarTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.searchBox {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  font-size: 18px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 10px 10px 36px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: var(--color-primary);
+}
+
+.contactsList {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.contactItem:hover {
+  background-color: var(--color-background);
+}
+
+.contactActive {
+  background-color: #E8EAF6;
+  border-left: 4px solid var(--color-primary);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.avatarPolice {
+  background-color: #1E2B6D;
+}
+
+.avatarLawyer {
+  background-color: #F58220;
+}
+
+.contactInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.contactName {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contactRole {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Chat Area */
+.chatArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #F8F9FA;
+}
+
+.chatHeader {
+  padding: 24px;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.chatHeaderInfo h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.chatHeaderInfo p {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.messagesList {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.messageWrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+
+.messageIncoming {
+  align-self: flex-start;
+}
+
+.messageOutgoing {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.messageBubble {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  line-height: 1.5;
+  position: relative;
+}
+
+.messageIncoming .messageBubble {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  border-bottom-left-radius: 4px;
+  color: var(--color-text-main);
+}
+
+.messageOutgoing .messageBubble {
+  background-color: var(--color-primary);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.messageTime {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
+
+.messageOutgoing .messageTime {
+  text-align: right;
+}
+
+.messageAttachment {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f1f3f4;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  margin-top: 12px;
+  border: 1px solid var(--color-border);
+}
+
+.messageIncoming .messageAttachment {
+  background-color: #F8F9FA;
+}
+
+.messageOutgoing .messageAttachment {
+  background-color: rgba(255,255,255,0.1);
+  border-color: transparent;
+  color: white;
+}
+
+.attachmentIcon {
+  color: var(--color-secondary);
+}
+
+.chatInputArea {
+  padding: 24px;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.attachBtn {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.attachBtn:hover {
+  background-color: #E8EAF6;
+  color: var(--color-primary);
+}
+
+.messageInput {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  font-size: 14px;
+  outline: none;
+  background-color: #F8F9FA;
+}
+
+.messageInput:focus {
+  border-color: var(--color-primary);
+  background-color: white;
+}
+
+.sendBtn {
+  background-color: var(--color-secondary);
+  color: white;
+  border: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.sendBtn:hover {
+  background-color: #E65100;
+}

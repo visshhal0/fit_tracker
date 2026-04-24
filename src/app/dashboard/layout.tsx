@@ -26,7 +26,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
               <span className="material-symbols-outlined">description</span>
               Documents
             </Link>
-            <Link href="#" className={styles.sidebarLink}>
+            <Link href="/dashboard/messages" className={`${styles.sidebarLink} ${pathname === '/dashboard/messages' ? styles.sidebarLinkActive : ''}`}>
               <span className="material-symbols-outlined">chat_bubble_outline</span>
               Messages
             </Link>
