@@ -1,0 +1,372 @@
+/* Main Content */
+.mainContent {
+  padding: 32px;
+  max-width: 1200px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 16px;
+}
+
+/* KPI Grid */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.kpiCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.kpiTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.kpiValue {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.kpiNumber {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.kpiNumberSecondary {
+  color: var(--color-secondary);
+}
+
+.kpiDesc {
+  font-size: 14px;
+  color: var(--color-text-main);
+}
+
+.kpiDate {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 4px;
+}
+
+.kpiDateDesc {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.kpiAccent {
+  border-left: 4px solid var(--color-secondary);
+}
+
+/* Bottom Grid */
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  color: var(--color-primary);
+}
+
+.sectionHeader span {
+  font-size: 24px;
+}
+
+.sectionHeader h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Primary Case Summary */
+.caseCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.caseHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.firTag {
+  background: #E8EAF6;
+  color: var(--color-primary);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.caseTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.caseLocation {
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.statusBadge {
+  background: #FEECE3;
+  color: var(--color-warning-text);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-secondary);
+  border-radius: 50%;
+}
+
+/* Timeline */
+.timeline {
+  margin-top: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.timelineItem {
+  display: flex;
+  gap: 24px;
+  position: relative;
+  padding-bottom: 32px;
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineLine {
+  position: absolute;
+  left: 7px;
+  top: 24px;
+  bottom: -8px;
+  width: 2px;
+  background-color: var(--color-border);
+  z-index: 1;
+}
+
+.timelineItem:last-child .timelineLine {
+  display: none;
+}
+
+.timelineDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--color-border);
+  z-index: 2;
+  position: relative;
+  margin-top: 4px;
+}
+
+.timelineDotCompleted {
+  background-color: var(--color-primary);
+}
+
+.timelineDotActive {
+  background-color: var(--color-secondary);
+  box-shadow: 0 0 0 4px #FEECE3;
+}
+
+.timelineContent h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.timelineContent p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.timelineItem.active h4 {
+  color: var(--color-warning-text);
+}
+
+.timelineItem.disabled h4, .timelineItem.disabled p {
+  color: var(--color-border);
+}
+
+.caseFooter {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ioInfo {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.ioInfo strong {
+  color: var(--color-text-main);
+}
+
+.fullCaseLink {
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Recent Activity */
+.activityCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.activityItem {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.activityItem:last-child {
+  margin-bottom: 0;
+}
+
+.activityIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconBlue { background: #E8EAF6; color: var(--color-primary); }
+.iconOrange { background: #FEECE3; color: var(--color-secondary); }
+.iconPurple { background: #F3E5F5; color: #6A1B9A; }
+.iconGreen { background: #E8F5E9; color: var(--color-success-text); }
+
+.activityContent h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 4px;
+}
+
+.activityContent p {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.activityTime {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+/* Legal Aid Card */
+.legalAidCard {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.legalAidTag {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.legalAidTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.legalAidDesc {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.btnWhite {
+  background: white;
+  color: var(--color-primary);
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.shieldIcon {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  font-size: 120px;
+  color: rgba(255, 255, 255, 0.05);
+}

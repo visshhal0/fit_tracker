@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nyaya-Setu FIR Tracker | Digital India</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#6d3a00",
+                    "secondary-fixed-dim": "#ffb77a",
+                    "background": "#f8f9fb",
+                    "on-background": "#191c1e",
+                    "on-surface": "#191c1e",
+                    "surface-bright": "#f8f9fb",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c6c5d4",
+                    "tertiary-fixed": "#cfe6f2",
+                    "on-surface-variant": "#454652",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#1e333c",
+                    "surface-tint": "#4c56af",
+                    "on-primary-container": "#8690ee",
+                    "primary": "#000666",
+                    "on-tertiary-fixed": "#071e27",
+                    "surface-container": "#eceef0",
+                    "surface": "#f8f9fb",
+                    "surface-variant": "#e0e3e5",
+                    "primary-container": "#1a237e",
+                    "on-primary-fixed-variant": "#343d96",
+                    "on-primary-fixed": "#000767",
+                    "tertiary": "#071e27",
+                    "surface-container-low": "#f2f4f6",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#e0e0ff",
+                    "on-tertiary-container": "#859ba6",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-secondary-container": "#683700",
+                    "secondary-container": "#fe9832",
+                    "inverse-primary": "#bdc2ff",
+                    "tertiary-fixed-dim": "#b4cad6",
+                    "surface-container-high": "#e6e8ea",
+                    "error": "#ba1a1a",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2d3133",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "on-secondary-fixed": "#2e1500",
+                    "secondary": "#8f4e00",
+                    "on-tertiary-fixed-variant": "#354a53",
+                    "outline": "#767683",
+                    "secondary-fixed": "#ffdcc2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "stack-lg": "48px",
+                    "stack-sm": "12px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "stack-md": "24px",
+                    "margin-desktop": "48px"
+            },
+            "fontFamily": {
+              "public-sans": ['"Public Sans"', 'sans-serif']
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; background-color: #f8f9fb; color: #191c1e; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .statutory-border { border-left: 4px solid #fe9832; }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="bg-white dark:bg-slate-950 docked full-width top-0 z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm fixed w-full">
+<div class="flex justify-between items-center h-16 w-full px-6 lg:px-12 max-w-screen-2xl mx-auto">
+<div class="text-xl font-black text-indigo-900 dark:text-indigo-50 uppercase font-public-sans">Nyaya-Setu FIR Tracker</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-orange-600 dark:text-orange-400 border-b-2 border-orange-600 dark:border-orange-400 pb-1 font-public-sans text-sm font-semibold tracking-tight transition-all active:scale-95 duration-150" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-public-sans text-sm font-semibold tracking-tight hover:text-indigo-800 dark:hover:text-indigo-200 transition-all active:scale-95 duration-150" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-public-sans text-sm font-semibold tracking-tight hover:text-indigo-800 dark:hover:text-indigo-200 transition-all active:scale-95 duration-150" href="#">Track FIR</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-public-sans text-sm font-semibold tracking-tight hover:text-indigo-800 dark:hover:text-indigo-200 transition-all active:scale-95 duration-150" href="#">File Complaint</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-sm text-label-sm hover:opacity-90 transition-all active:scale-95">User Login</button>
+</div>
+</div>
+</nav>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative overflow-hidden py-24 lg:py-32 bg-surface-container-lowest">
+<div class="max-w-screen-2xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-label-sm font-label-sm mb-6">
+<span class="material-symbols-outlined text-sm mr-2" data-icon="gavel">gavel</span>
+                        GOVERNMENT OF INDIA INITIATIVE
+                    </div>
+<h1 class="font-h1 text-h1 text-primary mb-6 max-w-xl">
+                        Digital India: Transparent FIR Tracking &amp; Legal Communication
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Ensuring justice is accessible, transparent, and efficient. Track your First Information Report in real-time and communicate securely with legal authorities.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-h3 text-body-md font-bold shadow-lg flex items-center justify-center hover:shadow-xl transition-all active:scale-95">
+                            Track Your FIR
+                            <span class="material-symbols-outlined ml-2" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-xl font-body-md font-bold flex items-center justify-center hover:bg-primary-fixed transition-all active:scale-95">
+                            File a Complaint
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary-fixed opacity-20 rounded-full blur-3xl"></div>
+<div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border border-outline-variant">
+<img alt="Indian Court and Justice" class="w-full h-[500px] object-cover" data-alt="Stately architecture of an Indian High Court building with pillars and the Ashoka Chakra symbol under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcd0JVYaL4OKtrjHN0Ue1e5i7aaAgnMswvppGjvpK2rgzAENFuVWfp7DCBZKe4DR_vo5O0vyye55YpkYNzOJa7ucpMkLn14d7sDA3Wb8dARpflfoDm9Rv96Ig2FIdMh1ZYWzN7p7KlLAEZAKceWYrrUZ8PHG-6DSlZ2OTdc_FKlnzx1HQRMysENGQbT63l-uBLEp5fY3pi2hLcdv3g2onfnBEG3Yj4Q-OMrgjxfy6og6_rnd-eMrcsnNvy6G5lfwrPaEJ69cGS6vBJ"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 glass-effect m-4 rounded-xl">
+<div class="flex items-center justify-between">
+<div>
+<p class="text-label-sm font-label-sm text-primary">LIVE STATUS</p>
+<p class="text-body-md font-bold text-on-surface">FIR #4529/2024</p>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase">Investigation Ongoing</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-24 bg-background">
+<div class="max-w-screen-2xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-primary mb-4">Advanced Digital Infrastructure</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Modernizing legal procedures through secure digital gateways and automated notification systems.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<!-- Feature 1 -->
+<div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-primary-fixed rounded-lg flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="update" data-weight="fill">update</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-3">Real-time Updates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Get instant SMS and email notifications whenever there is progress in your case status or a new document is filed.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-secondary-fixed rounded-lg flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="security" data-weight="fill">security</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-3">Secure Communication</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Encrypted messaging channel for direct communication between complainants and investigating officers.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-lg flex items-center justify-center text-tertiary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="calendar_month" data-weight="fill">calendar_month</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-3">Hearing Schedules</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Integrated court calendar showing upcoming hearing dates, courtroom locations, and judicial officers assigned.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stakeholders Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-6 lg:px-12">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="rounded-2xl overflow-hidden h-64 shadow-lg border border-white">
+<img alt="Police Personnel" class="w-full h-full object-cover" data-alt="Professional Indian police officers in uniform working diligently at a modern computer desk in a bright office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBHy2TxDgA47-eY9UOEMNeVy4D6jxlVP5pWaPRo85u6cpCLfC5iBTKRdpIzrgCSl1Jm3zKr_rgnLSgzfLcM0QTgmA_5hFOc6wa5LTpx1UvHF7-aSLjo4-W5OUGuKTW_lCjBF4gc70hlfF9ijxqpNOQSJ2crX_bP4ZBc32GlcztZlvEI9tYAhzv5EG4b5qOoJ30o-rn10-MOBZUlzYl7lRETIUIcJYysQTWDUQl2tedYtHZBdO1XWYl8-uUXm2zAV5AH2znVpzP77Vv"/>
+</div>
+<div class="bg-primary p-6 rounded-2xl text-white">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="diversity_3">diversity_3</span>
+<h4 class="font-h3 text-body-lg font-bold mb-2">Public Trust</h4>
+<p class="text-sm opacity-80">Building a bridges between citizens and the law enforcement system.</p>
+</div>
+</div>
+<div class="space-y-4 pt-12">
+<div class="bg-secondary-container p-6 rounded-2xl text-on-secondary-container">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="balance">balance</span>
+<h4 class="font-h3 text-body-lg font-bold mb-2">Legal Accuracy</h4>
+<p class="text-sm opacity-80">Reducing clerical errors through digital standardization of reports.</p>
+</div>
+<div class="rounded-2xl overflow-hidden h-64 shadow-lg border border-white">
+<img alt="Legal Consultation" class="w-full h-full object-cover" data-alt="Close up of two hands shaking over a legal document, representing a professional agreement and justice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKpWdcJfyzpDCOi1Hvz4yVjYxZ6ja9Q7pcDdjtwX2G2oQAiff5msYRYqEWwXMiHJEiV3BySobXoQjPAP8picyeMh15R4zV1l6yaL2NBe4K-7VVFZMUMYlnRARr_DjiPBoOO2TdxPbza3UxBRnjAc72KJOFXgnFwsh-C3VfIzjyT0DjXqWq6K09BWGWpRuvj0yatSFw_4hSDK9cbk6pLYKTLP8c6QAZ3nH4KOYVzB-ZV-ytqUSTRm8BnD7jsv_fIvRz8kZTJHtIVw0C"/>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="font-h2 text-h2 text-primary mb-8">Empowering Every Stakeholder</h2>
+<div class="space-y-8">
+<div class="statutory-border pl-6">
+<h4 class="font-h3 text-body-lg font-bold text-primary mb-2">For Complainants</h4>
+<p class="font-body-md text-on-surface-variant">Full visibility into the status of your FIR without needing to visit the police station repeatedly. Transparent access to legal documents.</p>
+</div>
+<div class="statutory-border pl-6 border-indigo-900">
+<h4 class="font-h3 text-body-lg font-bold text-primary mb-2">For Legal Authorities</h4>
+<p class="font-body-md text-on-surface-variant">Streamlined case management, automated filing, and efficient tracking of investigation milestones to improve conviction rates.</p>
+</div>
+<div class="statutory-border pl-6 border-slate-400">
+<h4 class="font-h3 text-body-lg font-bold text-primary mb-2">For the Accused</h4>
+<p class="font-body-md text-on-surface-variant">Right to information ensured through digital availability of FIR copies and clear notification of court summons.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-20 bg-primary text-on-primary">
+<div class="max-w-screen-2xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+<div>
+<div class="text-h1 font-h1 mb-2">1.2M+</div>
+<div class="text-label-sm font-label-sm opacity-70 uppercase tracking-widest">FIRs Digitized</div>
+</div>
+<div>
+<div class="text-h1 font-h1 mb-2">450k+</div>
+<div class="text-label-sm font-label-sm opacity-70 uppercase tracking-widest">Cases Resolved</div>
+</div>
+<div>
+<div class="text-h1 font-h1 mb-2">98%</div>
+<div class="text-label-sm font-label-sm opacity-70 uppercase tracking-widest">Transparency Rating</div>
+</div>
+<div>
+<div class="text-h1 font-h1 mb-2">15k+</div>
+<div class="text-label-sm font-label-sm opacity-70 uppercase tracking-widest">Police Stations Linked</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24">
+<div class="max-w-screen-xl mx-auto px-6 lg:px-12">
+<div class="bg-white rounded-3xl p-12 border border-slate-200 shadow-2xl relative overflow-hidden text-center">
+<div class="absolute top-0 right-0 p-12 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]" data-icon="policy">policy</span>
+</div>
+<h2 class="font-h2 text-h2 text-primary mb-6">Take the First Step Towards Justice</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">Join thousands of citizens utilizing Nyaya-Setu for a more efficient and transparent legal experience. Your right to information is just a click away.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-body-md font-bold hover:shadow-lg transition-all">
+                            Access Your Dashboard
+                        </button>
+<button class="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-xl font-body-md font-bold hover:shadow-lg transition-all">
+                            Verify Document Authenticity
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-12 w-full">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center py-10 px-6 lg:px-12 max-w-screen-2xl mx-auto">
+<div class="mb-6 md:mb-0">
+<div class="text-lg font-bold text-slate-700 dark:text-slate-300 font-public-sans mb-2">Nyaya-Setu</div>
+<p class="font-public-sans text-xs leading-relaxed text-slate-500 dark:text-slate-500 max-w-md">© 2024 National Crime Records Bureau. Ministry of Home Affairs, Government of India.</p>
+</div>
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="text-slate-500 font-public-sans text-xs hover:text-orange-600 transition-colors cursor-pointer" href="#">Police HQ</a>
+<a class="text-slate-500 font-public-sans text-xs hover:text-orange-600 transition-colors cursor-pointer" href="#">Helpline: 112</a>
+<a class="text-slate-500 font-public-sans text-xs hover:text-orange-600 transition-colors cursor-pointer" href="#">Legal Disclaimer</a>
+<a class="text-slate-500 font-public-sans text-xs hover:text-orange-600 transition-colors cursor-pointer" href="#">Privacy Policy</a>
+<a class="text-slate-500 font-public-sans text-xs hover:text-orange-600 transition-colors cursor-pointer" href="#">Digital India Portal</a>
+</div>
+</div>
+</footer>
+</body></html>
